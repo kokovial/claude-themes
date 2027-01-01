@@ -11,7 +11,7 @@ A white chat column on bubblegum pink, black ink and cyan accents. Beside the co
 At the prompt of a terminal session:
 
 ```
-/plugin install pink-slip --marketplace wevial/claude-themes
+/plugin install pink-slip --marketplace kokovial/claude-themes
 ```
 
 Answer `y` to add the marketplace, then pick a scope (user, the first, applies it everywhere).
@@ -19,10 +19,10 @@ Answer `y` to add the marketplace, then pick a scope (user, the first, applies i
 From a shell:
 
 ```bash
-claude plugin install pink-slip --marketplace wevial/claude-themes
+claude plugin install pink-slip --marketplace kokovial/claude-themes
 ```
 
-In the desktop app, where `/plugin` does not run: click + next to the prompt box, then Plugins, Add marketplace with `wevial/claude-themes`, then Add plugin.
+In the desktop app, where `/plugin` does not run: click + next to the prompt box, then Plugins, Add marketplace with `kokovial/claude-themes`, then Add plugin.
 
 Themes draw in the desktop and mobile apps; the terminal keeps its own look.
 
