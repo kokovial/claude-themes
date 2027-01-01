@@ -1,6 +1,6 @@
 {
   "name": "claude-themes",
-  "owner": { "name": "wevial" },
+  "owner": { "name": "kokovial" },
   "plugins": [
     {
       "name": "pink-slip",
